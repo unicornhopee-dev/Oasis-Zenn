@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Oasis Zen — Không gian tĩnh lặng</title>
+  <meta name="description" content="Oasis Zen — Không gian trực tuyến dành cho thiền định, tĩnh lặng và bình yên nội tâm." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Oasis Zen - Trang chủ">Oasis Zen</a>
+
+      <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Mở menu">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" role="navigation" aria-hidden="true">
+        <ul>
+          <li><a href="#home">Trang chủ</a></li>
+          <li><a href="#about">Về chúng tôi</a></li>
+          <li><a href="#sessions">Buổi thiền</a></li>
+          <li><a href="#contact">Liên hệ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="main">
+    <section class="hero" aria-label="Phần giới thiệu Oasis Zen">
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-media" aria-hidden="true">
+          <!-- Calming SVG illustration used as focal image -->
+          <svg class="zen-illustration" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid meet" role="img" aria-hidden="true">
+            <defs>
+              <linearGradient id="g-sky" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0" stop-color="#f6f3ec"/>
+                <stop offset="1" stop-color="#e6efe9"/>
+              </linearGradient>
+              <linearGradient id="g-sun" x1="0" x2="1">
+                <stop offset="0" stop-color="#FFE7C4"/>
+                <stop offset="1" stop-color="#FFD8A8"/>
+              </linearGradient>
+              <linearGradient id="g-water" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0" stop-color="#d6ece6"/>
+                <stop offset="1" stop-color="#bfe4da"/>
+              </linearGradient>
+            </defs>
+
+            <rect width="1200" height="700" fill="url(#g-sky)" rx="28" ry="28"/>
+
+            <!-- Sun -->
+            <circle cx="900" cy="160" r="90" fill="url(#g-sun)" opacity="0.95"/>
+
+            <!-- Gentle hills -->
+            <path d="M0 420 C200 360 280 360 480 420 C680 480 860 480 1200 420 L1200 700 L0 700 Z"
+                  fill="#cfe9dd" opacity="0.9"/>
+
+            <path d="M0 520 C220 460 360 460 540 520 C740 590 920 590 1200 520 L1200 700 L0 700 Z"
+                  fill="#e6f5ef" opacity="0.85"/>
+
+            <!-- Water with subtle waves -->
+            <g transform="translate(0,560)">
+              <rect width="1200" height="140" fill="url(#g-water)"/>
+              <path d="M0 40 C150 20 230 60 420 40 C610 20 710 60 920 40 C1080 24 1180 60 1200 40 L1200 140 L0 140 Z"
+                    fill="#bfe4da" opacity="0.6"/>
+            </g>
+
+            <!-- Minimal zen stones -->
+            <g transform="translate(160,420)">
+              <ellipse cx="120" cy="110" rx="120" ry="36" fill="#c7d9cf"/>
+              <ellipse cx="120" cy="90" rx="90" ry="30" fill="#b9cfbf"/>
+              <ellipse cx="120" cy="74" rx="60" ry="22" fill="#a9c6b3"/>
+            </g>
+
+            <!-- Logo-like lotus shape -->
+            <g transform="translate(560,300) scale(0.9)">
+              <path d="M80 120 C60 60 120 20 160 60 C200 20 260 60 240 120 C140 180 140 180 80 120 Z" fill="#fff" opacity="0.9"/>
+              <path d="M160 60 C140 20 200 20 220 60 C240 100 200 120 160 60 Z" fill="#ffd8a8" opacity="0.85"/>
+            </g>
+          </svg>
+        </div>
+
+        <div class="hero-content">
+          <h1 class="title">Oasis Zen</h1>
+          <p class="subtitle">Không gian tĩnh lặng để thở, lắng nghe và trở về với bình yên nội tại.</p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#sessions">Bắt đầu thiền</a>
+            <a class="btn btn-ghost" href="#about">Tìm hiểu thêm</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="info container" aria-labelledby="about-heading">
+      <h2 id="about-heading">Về Oasis Zen</h2>
+      <p>Oasis Zen thiết kế những buổi thiền ngắn, âm thanh nền dịu nhẹ và hướng dẫn tập trung giúp bạn xây dựng thói quen tĩnh lặng trong đời sống hàng ngày.</p>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Buổi thiền ngắn</h3>
+          <p>10–15 phút, phù hợp cho người bận rộn muốn nghỉ ngơi giữa ngày.</p>
+        </article>
+
+        <article class="card">
+          <h3>Âm thanh nền</h3>
+          <p>Âm thanh thiên nhiên, tiếng chuông nhẹ nhàng, chọn theo tâm trạng.</p>
+        </article>
+
+        <article class="card">
+          <h3>Hướng dẫn từng bước</h3>
+          <p>Hướng dẫn dễ hiểu, phù hợp cả người mới và người đã có kinh nghiệm.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="sessions" class="sessions container" aria-labelledby="sessions-heading">
+      <h2 id="sessions-heading">Buổi thiền nổi bật</h2>
+      <ul class="session-list">
+        <li class="session">
+          <h4>Buổi Thở Nhẹ</h4>
+          <p>10 phút hướng dẫn tập trung vào hơi thở để giảm căng thẳng nhanh.</p>
+          <a class="link" href="#contact">Tham gia</a>
+        </li>
+        <li class="session">
+          <h4>Thiền Bình Yên</h4>
+          <p>20 phút với âm thanh nước và hướng dẫn chánh niệm.</p>
+          <a class="link" href="#contact">Tham gia</a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact" class="contact container" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Liên hệ</h2>
+      <p>Nếu bạn có câu hỏi hoặc muốn hợp tác, vui lòng gửi thư tới: <a href="mailto:hello@oasiszen.example">hello@oasiszen.example</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Oasis Zen — Không gian của tĩnh lặng.</p>
+      <nav aria-label="Liên kết nhanh">
+        <a href="#about">Về</a>
+        <a href="#sessions">Buổi thiền</a>
+        <a href="#contact">Liên hệ</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
